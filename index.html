@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte Rendu - TP4 Python</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .page {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #2c3e50;
+            margin: 5px 0;
+        }
+        .header h3 {
+            color: #7f8c8d;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-weight: bold;
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        pre.code-block {
+            background-color: #2b2b2b;
+            color: #a9b7c6;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; 
+            word-wrap: break-word;
+            border-left: 4px solid #3498db;
+        }
+        pre.execution-block {
+            background-color: #0c0c0c;
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; 
+            word-wrap: break-word;
+            border-left: 4px solid #2ecc71;
+        }
+        /* Syntax highlighting */
+        .kw { color: #cc7832; font-weight: bold; }
+        .str { color: #6a8759; }
+        .func { color: #ffc66d; }
+        .cmt { color: #808080; font-style: italic; }
+        .num { color: #6897bb; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <h1>Compte Rendu des Travaux Pratiques</h1>
+            <h2>Programmation Python</h2>
+            <h3>TP4 : Les fonctions</h3>
+        </div>
+
+        <div class="student-info">
+            <div>Nom et Prénom : Gaidi Youssef</div>
+            <div>Classe : 1 SI G2</div>
+        </div>
+
+        <!-- Exercice 1 -->
+        <div class="exercise">
+            <h2>Exercice 1</h2>
+            <p>Prédiction des affichages attendus pour chaque bloc de code :</p>
+            
+            <h3>Bloc 1 : fonction bonjour</h3>
+<pre class="execution-block">
+Donner votre nom: Ali
+Bonjour Ali
+</pre>
+
+            <h3>Bloc 2 : fonction somme100</h3>
+<pre class="execution-block">
+La somme des 100 premiers entiers strictement positifs est 5050
+</pre>
+
+            <h3>Bloc 3 : fonction factorielle</h3>
+<pre class="execution-block">
+5! = 120
+</pre>
+
+            <h3>Bloc 4 : fonction presentation</h3>
+<pre class="execution-block">
+Je m'appelle Ahmed, j'ai 18 ans et j'habite à Mateur
+Je m'appelle Salim, j'ai 20 ans et j'habite à Mateur
+Je m'appelle Lilya, j'ai 19 ans et j'habite à Bizerte
+Je m'appelle Hanen, j'ai 22 ans et j'habite à Tunis
+</pre>
+
+            <h3>Bloc 5 : fonction carréCube</h3>
+<pre class="execution-block">
+Donner un entier: 3
+Le carré de 3 est 9
+Le cube de 3 est 27
+</pre>
+
+            <h3>Bloc 6 : fonction avec *args</h3>
+<pre class="execution-block">
+La somme est 83.85
+</pre>
+
+            <h3>Bloc 7 : fonction avec **kwargs</h3>
+<pre class="execution-block">
+nom = ahmed
+login = ahmed01
+age = 25
+</pre>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="exercise">
+            <h2>Exercice 2</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+<span class="kw">def</span> <span class="func">saisie</span>():
+    n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner un entier entre 2 et 25 : '</span>))
+    <span class="kw">while</span> n &lt; <span class="num">2</span> <span class="kw">or</span> n &gt; <span class="num">25</span>:
+        n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Erreur. Donner un entier entre 2 et 25 : '</span>))
+    <span class="kw">return</span> n
+
+<span class="kw">def</span> <span class="func">triangle</span>(n):
+    <span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(<span class="num">1</span>, n + <span class="num">1</span>):
+        <span class="func">print</span>(<span class="str">f'{"*" * i}'</span>)
+
+<span class="cmt"># Programme principal</span>
+valeur = <span class="func">saisie</span>()
+<span class="func">triangle</span>(valeur)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner un entier entre 2 et 25 : 7
+*
+**
+***
+****
+*****
+******
+*******
+</pre>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="exercise">
+            <h2>Exercice 3</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+<span class="kw">def</span> <span class="func">traiterLigne</span>(ligne):
+    res = ligne.<span class="func">split</span>()
+    nom_etudiant = res[<span class="num">0</span>]
+    moyenne = <span class="func">float</span>(res[<span class="num">1</span>])
+    
+    <span class="kw">if</span> moyenne &gt;= <span class="num">10</span>:
+        msg = <span class="str">f'{nom_etudiant}: Admis'</span>
+        <span class="func">print</span>(msg)
+        <span class="cmt"># Écriture dans res.txt (Ajout "a" pour append)</span>
+        <span class="kw">with</span> <span class="func">open</span>(<span class="str">'res.txt'</span>, <span class="str">'a'</span>) <span class="kw">as</span> fichier_res:
+            fichier_res.<span class="func">write</span>(<span class="str">f'{msg}\n'</span>)
+    <span class="kw">else</span>:
+        <span class="func">print</span>(<span class="str">f'{nom_etudiant}: Non admis'</span>)
+
+<span class="kw">def</span> <span class="func">parcourirFichier</span>(nomFichier):
+    <span class="cmt"># On vide le fichier res.txt s'il existe avant de commencer</span>
+    <span class="func">open</span>(<span class="str">'res.txt'</span>, <span class="str">'w'</span>).<span class="func">close</span>()
+    
+    <span class="kw">with</span> <span class="func">open</span>(nomFichier, <span class="str">'r'</span>) <span class="kw">as</span> fichier:
+        <span class="kw">for</span> ligne <span class="kw">in</span> fichier:
+            <span class="func">traiterLigne</span>(ligne)
+
+<span class="cmt"># Programme principal</span>
+<span class="func">parcourirFichier</span>(<span class="str">'data.txt'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Walid_Sassi: Admis
+Ahmed_Rouissi: Non admis
+Hela_Ben_Amor: Non admis
+Khawla_Arbi: Admis
+
+[Contenu généré dans res.txt]
+Walid_Sassi: Admis
+Khawla_Arbi: Admis
+</pre>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="exercise">
+            <h2>Exercice 4</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+<span class="kw">import</span> random
+
+<span class="kw">def</span> <span class="func">saisie</span>(bMin, bMax):
+    n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">f'Donner un entier entre {bMin} et {bMax}: '</span>))
+    <span class="kw">while</span> n &lt; bMin <span class="kw">or</span> n &gt; bMax:
+        n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">f'Erreur. Donner un entier entre {bMin} et {bMax}: '</span>))
+    <span class="kw">return</span> n
+
+<span class="kw">def</span> <span class="func">genererEntier</span>(bMin, bMax):
+    <span class="kw">return</span> random.<span class="func">randint</span>(bMin, bMax)
+
+<span class="kw">def</span> <span class="func">jouer</span>():
+    bMin = <span class="num">10</span>
+    bMax = <span class="num">50</span>
+    entier_secret = <span class="func">genererEntier</span>(bMin, bMax)
+    trouve = <span class="kw">False</span>
+    
+    <span class="kw">while not</span> trouve:
+        essai = <span class="func">saisie</span>(bMin, bMax)
+        <span class="kw">if</span> essai &lt; entier_secret:
+            <span class="func">print</span>(<span class="str">f'{"Il faut un entier plus grand"}'</span>)
+        <span class="kw">elif</span> essai &gt; entier_secret:
+            <span class="func">print</span>(<span class="str">f'{"Il faut un entier plus petit"}'</span>)
+        <span class="kw">else</span>:
+            <span class="func">print</span>(<span class="str">f'{"Bravo, vous avez trouvé l\'entier recherché."}'</span>)
+            trouve = <span class="kw">True</span>
+
+<span class="cmt"># Programme principal</span>
+<span class="func">jouer</span>()
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner un entier entre 10 et 50: 15
+Il faut un entier plus grand
+Donner un entier entre 10 et 50: 20
+Il faut un entier plus grand
+Donner un entier entre 10 et 50: 30
+Il faut un entier plus petit
+Donner un entier entre 10 et 50: 25
+Il faut un entier plus petit
+Donner un entier entre 10 et 50: 22
+Bravo, vous avez trouvé l'entier recherché.
+</pre>
+        </div>
+
+    </div>
+</body>
+</html>
